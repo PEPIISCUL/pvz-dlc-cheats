@@ -8,13 +8,13 @@ These cheats are fan made
 
 Itch.io page (Latest Download) - [pepiisded.itch.io/pvz-dlc-251-save-file-editor]
 
-**Downloads**
+<u>**Downloads**</u>
 
 Go to **[Releases](../../releases)** and download the version that matches your PvZ DLC:
 - Latest Version - For the newest version of Pvz DLC
 - Older Versions - Older builds for previous mod versions (such as v2.5.1)
 
-**How to Use**
+<u>**How to Use**</u>
 - Download the zip file that matches your Pvz DLC version
 - Extract the zip file to a folder of your choice and run the PVZDLCCHEATS.exe (for 2.5.1 its DLCCHEAT.exe)
 - either read the tutorial in the app or watch the youtube one linked on the Itch.io page
